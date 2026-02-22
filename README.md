@@ -1,5 +1,24 @@
-# 💫 About Me:
-🔭 I’m currently working on  <br>- Building scalable React applications with real-time features  <br>- Developing custom PCF Controls for Dynamics 365  <br>- Creating AI-powered tools like Resume Enhancer & SaaS products  <br><br>👯 I’m looking to collaborate on  <br>- React / Next.js open-source projects  <br>- SaaS product development  <br>- AI-integrated web applications  <br>- High-performance frontend architecture projects  <br><br>🤝 I’m looking for help with  <br>- Scaling SaaS products globally  <br>- Advanced System Design concepts  <br>- Building developer-focused micro-products  <br><br>🌱 I’m currently learning  <br>- Advanced System Design  <br>- Performance optimization at scale  <br>- AI integration in production apps  <br>- Cloud deployment strategies (Azure / Vercel)  <br><br>💬 Ask me about  <br>- React performance optimization  <br>- Building scalable MERN applications  <br>- JWT authentication systems  <br>- Real-time apps with WebSockets  <br>- UI/UX optimization & responsive design  <br><br>⚡ Fun fact  <br>- I love turning complex business problems into clean, scalable UI solutions 🚀  <br>- I optimize React apps until Lighthouse stops complaining 😄  
+🔭 Currently working on  
+- Scalable React apps with real-time features  
+- Custom PCF Controls for Dynamics 365  
+- AI-powered SaaS tools  
+
+👯 Open to collaborate on  
+- React / Next.js projects  
+- SaaS & AI web apps  
+
+🌱 Learning  
+- System Design  
+- Performance at scale  
+- Cloud (Azure / Vercel)  
+
+💬 Ask me about  
+- React optimization  
+- MERN stack  
+- JWT auth & WebSockets  
+
+⚡ Fun fact  
+I optimize React apps until Lighthouse gives up 😄  
 
 
 ## 🌐 Socials:
