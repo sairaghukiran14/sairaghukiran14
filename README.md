@@ -1,8 +1,16 @@
+<div align="center">
+
 # Avula Sai Raghu Kiran
 
-Full Stack Developer based in Bengaluru, India.
+### Full Stack Developer · React · Node.js · TypeScript · Next.js · PostgreSQL
 
-[Portfolio](https://avulasairaghukiran.in) · [Email](mailto:avulasairaghukiran@gmail.com) · [GitHub](https://github.com/sairaghukiran14)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+HasaFlow%2C+HasaBoard+%26+more;2%2B+years+shipping+production+React%2FNext.js;Owns+features+end-to-end+%E2%80%94+DB+to+deployed+UI;Open+to+full-stack+roles" alt="Typing SVG" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-avulasairaghukiran.in-2F81F7?style=for-the-badge&logo=vercel&logoColor=white)](https://avulasairaghukiran.in)
+[![Email](https://img.shields.io/badge/Email-avulasairaghukiran%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avulasairaghukiran@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-sairaghukiran14-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sairaghukiran14)
+
+</div>
 
 ---
 
@@ -53,12 +61,20 @@ Role-based training platform (Visitor/Student/Admin) with timed content access a
 
 ## Technical Skills
 
-- **Frontend:** React.js, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, TanStack Query, Tailwind CSS, HTML5, CSS3/SCSS, Shadcn
-- **Backend:** Node.js, Express.js, REST APIs, GraphQL, JWT/OAuth, Webhook Integrations
-- **Databases:** PostgreSQL, MongoDB — schema design, query optimization
-- **Cloud & DevOps:** AWS (Amplify, CodeCommit, S3), Azure Functions, CI/CD, Git/GitHub, Vite, Microsoft Dynamics 365, PCF Controls
-- **Integrations:** Razorpay, Twilio WhatsApp API, DocuSeal, Ollama, OpenAI API
-- **Performance & Testing:** Core Web Vitals (LCP, CLS, INP), Lighthouse CI, Code Splitting, Jest, React Testing Library
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,vite,vscode,figma,jest" />
+
+**Integrations:** Razorpay · Twilio WhatsApp API · DocuSeal · Ollama · OpenAI API
+**Performance & Testing:** Core Web Vitals (LCP, CLS, INP) · Lighthouse CI · Code Splitting · Jest · React Testing Library
 
 ## Education
 
@@ -67,23 +83,48 @@ Role-based training platform (Visitor/Student/Admin) with timed content access a
 
 ## Latest Projects
 
-<p>
-  <a href="https://github.com/sairaghukiran14/hasaflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaflow&theme=default&hide_border=true" alt="HasaFlow" /></a>
-  <a href="https://github.com/sairaghukiran14/hasaboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaboard&theme=default&hide_border=true" alt="HasaBoard" /></a>
-</p>
-<p>
-  <a href="https://github.com/sairaghukiran14/openresumecraft"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=openresumecraft&theme=default&hide_border=true" alt="OpenResumeCraft" /></a>
-  <a href="https://github.com/sairaghukiran14/bhanu-ai-academy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=bhanu-ai-academy&theme=default&hide_border=true" alt="Bhanu AI Academy" /></a>
-</p>
+<div align="center">
+
+<a href="https://github.com/sairaghukiran14/hasaflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaflow&theme=tokyonight&hide_border=true" alt="HasaFlow" /></a>
+<a href="https://github.com/sairaghukiran14/hasaboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaboard&theme=tokyonight&hide_border=true" alt="HasaBoard" /></a>
+
+<a href="https://github.com/sairaghukiran14/openresumecraft"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=openresumecraft&theme=tokyonight&hide_border=true" alt="OpenResumeCraft" /></a>
+<a href="https://github.com/sairaghukiran14/bhanu-ai-academy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=bhanu-ai-academy&theme=tokyonight&hide_border=true" alt="Bhanu AI Academy" /></a>
+
+</div>
 
 > Replace the `repo=` values above with your actual repo names — these cards only render once a matching public repo exists.
 
 ## GitHub Stats
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=sairaghukiran14&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairaghukiran14&layout=compact&theme=default&hide_border=true" height="160" alt="Top Languages" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sairaghukiran14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sairaghukiran14&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairaghukiran14&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+
+</div>
+
+### Commit Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sairaghukiran14&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Commit Activity Graph" />
+</div>
+
+### Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/sairaghukiran14/sairaghukiran14/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</div>
+
+<sub>⚙️ The snake graph needs a one-time GitHub Action added to your `sairaghukiran14/sairaghukiran14` repo — say the word and I'll write that workflow file.</sub>
+
+### Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=sairaghukiran14&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+</div>
 
 ## Get in touch
 
@@ -91,4 +132,8 @@ If you're hiring for a product-focused full-stack role, or want to talk about Re
 
 ---
 
-<sub>![Profile views](https://komarev.com/ghpvc/?username=sairaghukiran14&color=grey&style=flat-square&label=profile+views)</sub>
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=sairaghukiran14&color=2F81F7&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
