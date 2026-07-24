@@ -93,7 +93,6 @@ Role-based training platform (Visitor/Student/Admin) with timed content access a
 
 </div>
 
-> Replace the `repo=` values above with your actual repo names — these cards only render once a matching public repo exists.
 
 ## GitHub Stats
 
