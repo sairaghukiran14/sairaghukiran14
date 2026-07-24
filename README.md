@@ -85,11 +85,11 @@ Role-based training platform (Visitor/Student/Admin) with timed content access a
 
 <div align="center">
 
-<a href="https://github.com/sairaghukiran14/hasaflow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaflow&theme=tokyonight&hide_border=true" alt="HasaFlow" /></a>
-<a href="https://github.com/sairaghukiran14/hasaboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=hasaboard&theme=tokyonight&hide_border=true" alt="HasaBoard" /></a>
+<a href="https://github.com/sairaghukiran14/hasaflow"><img src="https://res.cloudinary.com/b7cmb4qd/image/upload/v1784877979/Screenshot_2026-07-24_at_12.54.04_PM_fq64nq.png" alt="HasaFlow" /></a>
+<a href="https://github.com/sairaghukiran14/hasaboard"><img src="https://res.cloudinary.com/b7cmb4qd/image/upload/v1784877980/Screenshot_2026-07-24_at_12.53.46_PM_chhujs.png" alt="HasaBoard" /></a>
 
-<a href="https://github.com/sairaghukiran14/openresumecraft"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=openresumecraft&theme=tokyonight&hide_border=true" alt="OpenResumeCraft" /></a>
-<a href="https://github.com/sairaghukiran14/bhanu-ai-academy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sairaghukiran14&repo=bhanu-ai-academy&theme=tokyonight&hide_border=true" alt="Bhanu AI Academy" /></a>
+<a href="https://github.com/sairaghukiran14/openresumecraft"><img src="https://res.cloudinary.com/b7cmb4qd/image/upload/v1784877979/Screenshot_2026-07-24_at_12.54.19_PM_xsqjn2.png" alt="OpenResumeCraft" /></a>
+<a href="https://github.com/sairaghukiran14/bhanu-ai-academy"><img src="https://res.cloudinary.com/b7cmb4qd/image/upload/v1784877980/Screenshot_2026-07-24_at_12.54.34_PM_uvodru.png" alt="Bhanu AI Academy" /></a>
 
 </div>
 
